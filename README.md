@@ -2,6 +2,8 @@
 
 Five of my projects on one page, with an [AI Connect](https://github.com/tensorpass/aiconnect) chat beside them. Ask about the work and the page moves to the screen the answer is about.
 
+Live: https://ask-raghav-dua.vercel.app
+
 ![The page: the chat on the left, Krutrim screens on the right](docs/desktop.png)
 
 ## Why it works this way
